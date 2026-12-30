@@ -40,35 +40,40 @@
   </div>
 </header>
 
-<p>Firemark is a Mac app that adds an invisible watermark to your company's
-photos. The mark is made to survive resizing, cropping and re-saving, so you
+<p>Firemark is an app for Mac, iPhone and iPad that adds an invisible watermark to
+your company's photos. The mark is made to survive resizing, cropping and re-saving, so you
 can check a photo later and see if it's yours. Firemark works on copies and
 never changes your originals.</p>
 
 <p><a href="#privacy">Privacy Policy</a> &middot; <a href="#support">Support</a></p>
 
 <h2 id="privacy">Privacy Policy</h2>
-<p><em>Effective: December 27, 2026</em></p>
+<p><em>Effective: December 29, 2026</em></p>
 
 <p>Firemark has no accounts, no analytics, no ads and no trackers. Your
-photos are marked and checked on your Mac, and are never uploaded. We have no
+photos are marked and checked on your device, and we never upload them. We have no
 servers, so we never see your photos, your keys or your company's name.</p>
 
-<h3>What stays on your Mac</h3>
+<h3>What stays on your device</h3>
 <ul>
   <li><strong>Photos.</strong> Firemark opens only the photos and folders you
-  choose. Marked copies go in the folder you pick.</li>
-  <li><strong>Keys.</strong> Your keys are stored in your Mac's Keychain. If
+  choose, or the photos you send it from the Share menu. It may make temporary
+  copies while it works, and deletes them afterwards.</li>
+  <li><strong>Marked copies.</strong> These go where you choose: a folder, or your
+  Photos library. Firemark asks for permission to add to your library, which
+  doesn't let it see the photos already there. If you use iCloud Photos, Apple
+  syncs the copies like your other photos.</li>
+  <li><strong>Keys.</strong> Your keys are stored in your device's Keychain. If
   you were given a key file, it includes the name your administrator entered
   for you.</li>
   <li><strong>Settings.</strong> Firemark remembers the format, quality, file name
-  option and folder you used last.</li>
+  option and folder you used last, and the folders you allowed it to save in.</li>
 </ul>
 
 <h3>iCloud Keychain</h3>
 <p>Administrators can keep their admin keys in iCloud Keychain to use them on
-their other Macs. This is off unless you choose it. You can turn it on when you
-set up a company, and change it at any time in Company &rsaquo; iCloud
+their other devices. This is off unless you choose it. You can turn it on when you
+set up a company, and change it at any time under Company, in iCloud
 Keychain. Apple encrypts these keys end to end, and we can't access them.</p>
 
 <h3>When Firemark uses the internet</h3>
@@ -89,8 +94,8 @@ Keychain. Apple encrypts these keys end to end, and we can't access them.</p>
 <p>Anyone who has a marked copy can read the information stored in it:</p>
 <ul>
   <li><strong>Content Credentials</strong> include your company's name, the
-  signing time, the file names of the original and the copy, and small previews
-  of the photo. They don't include the name of the person who marked it.</li>
+  signing time, the file names of the original and the copy, and usually small
+  previews of the photo. They don't include the name of the person who marked it.</li>
   <li><strong>Photo details</strong> from the original are kept, such as the
   camera, date and location. If you don't want to share the location, remove it
   before marking.</li>
@@ -108,23 +113,43 @@ the App Store release notes.</p>
 
 <h2 id="support">Support</h2>
 <p>Have a question or found a bug? Email
-<a href="mailto:rnathkdev1@gmail.com">rnathkdev1@gmail.com</a>. You'll also find
-a guide in the app, under Help &rsaquo; Firemark Help.</p>
+<a href="mailto:rnathkdev1@gmail.com">rnathkdev1@gmail.com</a>. On a Mac, you'll
+also find a guide in the app, under Help &rsaquo; Firemark Help.</p>
 
-<h3>Why does it say &ldquo;Too plain to mark&rdquo;?</h3>
-<p>The photo doesn't have enough detail to hide a strong mark. Firemark still saves
-the copy, but may not find the mark after the photo is shared.</p>
+<h3>What do &ldquo;Lightly marked&rdquo; and &ldquo;Mark not readable&rdquo; mean?</h3>
+<p>The photo is too plain or too small to hide a strong mark. Firemark still saves
+the copy. &ldquo;Lightly marked&rdquo; means Firemark can find the mark now, but maybe not
+after the photo is shared. &ldquo;Mark not readable&rdquo; means it can't find the mark.</p>
 
 <h3>Why does one of my photos say &ldquo;Not marked&rdquo;?</h3>
 <p>Heavy compression, a tight crop or shrinking a photo to a very small size can
 remove the mark. So &ldquo;Not marked&rdquo; doesn't always mean the photo isn't
 yours.</p>
 
-<h3>My key file has expired. What now?</h3>
-<p>Ask your company's administrator for a new one, then open it with File
-&rsaquo; Import Key File.</p>
+<h3>How do I mark photos from the Photos app?</h3>
+<p>Set up your company or import your key file in Firemark first. Then select
+photos in Photos, choose Share &rsaquo; Firemark, and choose Mark. If you don't see
+Firemark on a Mac, turn it on in System Settings &rsaquo; General &rsaquo; Login Items
+&amp; Extensions &rsaquo; Sharing. On iPhone or iPad, tap More at the end of the row
+of apps.</p>
 
-<h3>I'm the administrator. How do I move to a new Mac?</h3>
+<h3>Why was my HEIC photo saved as a JPEG?</h3>
+<p>iPhone and iPad limit how much memory the Share menu can use, so Firemark saves
+HEIC photos as high-quality JPEGs there. To keep HEIC, mark the photo in the
+Firemark app. On a Mac, the Share menu saves JPEGs unless you choose another
+format.</p>
+
+<h3>Why does my copy have no Content Credentials?</h3>
+<p>Signing needs an internet connection. On iPhone and iPad, some very large photos
+also can't be signed from the Share menu; mark those in the Firemark app. The
+invisible mark is there either way.</p>
+
+<h3>My key file has expired. What now?</h3>
+<p>Ask your company's administrator for a new one, then open it. You can
+also choose Import Key File, in the File menu on a Mac or under Company on iPhone
+and iPad.</p>
+
+<h3>I'm the administrator. How do I move to a new device?</h3>
 <p>If your keys are in iCloud Keychain, sign in to the same Apple account and
 choose &ldquo;Continue as&rdquo; your company when Firemark opens. Otherwise,
 import your backup file. Without one of these, no one can recover the keys,
